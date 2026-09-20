@@ -14,9 +14,10 @@ AI 时代的成长与指引：个人实践与沉淀空间。
 |------|------|
 | `cursor/` | 近期重点：熟悉 Cursor（Agent、CLI 等） |
 | `journal/` | 周记 |
+| `think/` | 深度思考 / 专题推演 |
 | `daily-use/` | 日常场景用 AI（占位） |
 | `agentic-apps/` | 应用与 Agent 实践（占位） |
-| `fundamentals/` | 底层原理（占位） |
+| `fundamentals/` | 底层原理：LLM / 后训练等 |
 
 ## 协作原则
 
