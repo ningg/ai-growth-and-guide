@@ -184,3 +184,9 @@ Jev 按 token 计费与截断，两道上限**同时**生效：
 
 > 不要只问模型够不够聪明，要问它优化的是人类主观偏好，还是可被软件信任的校准决策。
 
+---
+
+## 9. 参考资料
+
+* Datawhale [Jev Cookbook · 简介](https://datawhalechina.github.io/jev-cookbook/introduction/)：System One 调用形态；原语 Choice / Score / Noul；原子问题 + 代码组合。
+
